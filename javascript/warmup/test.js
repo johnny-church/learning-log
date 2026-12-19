@@ -123,3 +123,14 @@ console.log(ord);
 const nambari=[1,2,3,4,5,6,7]
 const part=nambari.slice(0,3)
 console.log(part)
+
+//object destructuring
+const person=
+{
+    name:"john",
+    age:20
+}
+let {name:fname,age:yage}=person
+
+console.log(fname);
+console.log(yage);
