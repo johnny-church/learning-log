@@ -8,4 +8,4 @@ btn.addEventListener("click",()=>{
         return;
     }
     console.log(text)
-})
+});
