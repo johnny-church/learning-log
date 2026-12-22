@@ -14,9 +14,17 @@ btn.addEventListener("click",()=>{
     const li=document.createElement("li");
     const box=document.createElement("input");
     box.type="checkbox";
+    const span=document.createElement("span")
+    span.textContent=text;
+
+    box.addEventListener("change",()=>
+    {
+        span.classList.toggle("done")
+    })
     
-    li.appendChild(box)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
-    li.append(text);
-    li.appendChild(remove)
+    li.append(box,span);
     list.appendChild(li)
+    
+    input.value=""
+    
 })
